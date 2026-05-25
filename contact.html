@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cafe Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header solid" data-header></header>
+
+  <main class="page-main" data-contact-page>
+    <section class="contact-layout">
+      <div class="page-hero reveal">
+        <span class="eyebrow" data-contact-eyebrow></span>
+        <h1 data-contact-heading></h1>
+        <p data-contact-text></p>
+        <div class="hero-actions">
+          <a class="btn primary" data-whatsapp-link data-contact-order target="_blank" rel="noreferrer"></a>
+          <a class="btn ghost" data-phone-link data-contact-call></a>
+        </div>
+      </div>
+
+      <aside class="contact-panel reveal">
+        <div>
+          <span>Location</span>
+          <strong data-contact-location></strong>
+        </div>
+        <div>
+          <span>Phone</span>
+          <strong data-contact-phone></strong>
+        </div>
+        <div>
+          <span>Hours</span>
+          <strong data-contact-hours></strong>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span data-cafe-name></span>
+    <span data-tagline></span>
+  </footer>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
